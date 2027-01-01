@@ -20,7 +20,7 @@ No Pigcraft/Sketchfab or CGTrader asset is included. No paid asset, login or sub
 
 Target: Redmi 8 class Android browser with WebGL, not a native app. DPR capped at 1.35; rendering capped near 30 fps; hidden tabs pause work. No real-time shadows or postprocessing; moderate procedural segments and the 2.3 MB external GLB. Internet is needed for Three.js and Mint. Physical Redmi 8 hardware has NOT been tested; target settings are not a hardware compatibility guarantee.
 
-The renderer presents its WebGL canvas directly. The status checks seven vertical foreground samples with readPixels and exposes data-pixel-samples on #stage. data-head="mint" confirms head crop loaded; data-fur="mint-original-texture" confirms original embedded map reuse. A positive sample is a render diagnostic, not proof of photorealism. Inspect the head, paws, suit and pose visually too. On load failure the original procedural fallback is explicitly reported, not passed off as the Mint head.
+The renderer presents its WebGL canvas directly. The status checks seven vertical foreground samples with readPixels and exposes data-pixel-samples on #stage. data-head="mint" confirms head crop loaded; data-fur="mint-original-texture" confirms original embedded map reuse. A positive sample is a render diagnostic, not proof of photorealism. Inspect the head, paws, suit and pose visually too. A loading cover hides the character until the real head arrives. No cartoon fallback head is rendered; on failure the status requests a refresh. The scene background is transparent, so sample counts cannot be satisfied by a solid WebGL clear color.
 
 ## Limits
 
